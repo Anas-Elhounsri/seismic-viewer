@@ -1,0 +1,35 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "seismic-viewer",
+  "description": "Interactive viewer for seismic waveforms.",
+  "identifier": "seismicViewer",
+  "codeRepository": "https://github.com/Anas-Elhounsri/seismic-viewer",
+  "readme": "https://github.com/Anas-Elhounsri/seismic-viewer/blob/main/README.md",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "0.9.0",
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Java",
+    "version": "17"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Anas",
+      "familyName": "El Hounsri",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "OEG"
+      }
+    }
+  ],
+  "dateModified": "2026-12-01",
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "https://github.com/Anas-Elhounsri/seismic-viewer-deps/1.2.0/",
+      "name": "seismic-viewer-deps"
+    }
+  ]
+}
